@@ -1,0 +1,73 @@
+{
+  "dataset": "handwritten synthetic document snippets",
+  "threshold": 0.65,
+  "train": [
+    {
+      "text": "account statement opening balance transactions closing balance",
+      "label": "statement"
+    },
+    {
+      "text": "monthly account balance debit credit statement",
+      "label": "statement"
+    },
+    {
+      "text": "bank statement transaction list account balance",
+      "label": "statement"
+    },
+    {
+      "text": "statement of account transactions and balances",
+      "label": "statement"
+    },
+    {
+      "text": "payment order beneficiary account transfer amount",
+      "label": "payment"
+    },
+    {
+      "text": "execute payment transfer beneficiary bank details",
+      "label": "payment"
+    },
+    {
+      "text": "payment instruction amount beneficiary reference",
+      "label": "payment"
+    },
+    {
+      "text": "bank transfer payment order beneficiary",
+      "label": "payment"
+    },
+    {
+      "text": "loan agreement borrower interest repayment schedule",
+      "label": "loan"
+    },
+    {
+      "text": "credit agreement loan principal interest borrower",
+      "label": "loan"
+    },
+    {
+      "text": "loan contract repayment term lender borrower",
+      "label": "loan"
+    },
+    {
+      "text": "lender loan agreement instalments interest rate",
+      "label": "loan"
+    }
+  ],
+  "test": [
+    {
+      "text": "account statement closing balance",
+      "label": "statement"
+    },
+    {
+      "text": "beneficiary payment order amount",
+      "label": "payment"
+    },
+    {
+      "text": "loan repayment agreement interest",
+      "label": "loan"
+    }
+  ],
+  "queries": [
+    "",
+    "payment order beneficiary transfer",
+    "unrelated document"
+  ]
+}

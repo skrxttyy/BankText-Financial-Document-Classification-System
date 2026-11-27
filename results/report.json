@@ -1,0 +1,95 @@
+{
+  "dataset": "handwritten synthetic document snippets",
+  "evaluation": {
+    "loan": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "payment": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "statement": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 3.0
+    }
+  },
+  "class_order": [
+    "loan",
+    "payment",
+    "statement"
+  ],
+  "confusion_matrix": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "coverage": 1.0,
+  "accepted_accuracy": 1.0,
+  "routes": [
+    {
+      "label": "statement",
+      "score": 0.7267866583482576,
+      "decision": "automatic"
+    },
+    {
+      "label": "payment",
+      "score": 0.7826234609413532,
+      "decision": "automatic"
+    },
+    {
+      "label": "loan",
+      "score": 0.7668741338822606,
+      "decision": "automatic"
+    }
+  ],
+  "queries": [
+    {
+      "label": null,
+      "score": null,
+      "decision": "review",
+      "reason": "empty_text"
+    },
+    {
+      "label": "payment",
+      "score": 0.8153358410794449,
+      "decision": "automatic"
+    },
+    {
+      "label": "statement",
+      "score": 0.3477947606358896,
+      "decision": "review"
+    }
+  ]
+}
